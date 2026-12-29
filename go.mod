@@ -2,6 +2,8 @@ module google-marketplace-bridge/api
 
 go 1.25.0
 
+toolchain go1.26.12
+
 require (
 	github.com/glebarez/sqlite v1.11.0
 	github.com/joho/godotenv v1.5.1
